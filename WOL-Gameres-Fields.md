@@ -44,7 +44,7 @@
     'pngs', /* (int) pings sent */
 ]
 ```
-### Match Player Information
+### Match Players Information
 ```js
 [
     'nam#', /* (str) player's name */
