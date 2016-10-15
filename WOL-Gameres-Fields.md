@@ -20,9 +20,9 @@
     'shrt', /* (bool) short game enabled */
     'supr', /* (bool) super weapons enabled */
     'aipl', /* (int) number of AI players */
-    'mode', /* (int) YR: game mode */
-    'bamr', /* (int) YR: build ally mvc redeploy */
-    'acco', /* (int) YR: related to game mode? */
+    'mode', /* (int) game mode (ra2/yr) */
+    'bamr', /* (int) build ally mvc redeploy (ra2/yr) */
+    'acco', /* (int) related to game mode? (ra2/yr) */
 ]
 ```
 ### Client Information
