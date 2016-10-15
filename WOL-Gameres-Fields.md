@@ -25,7 +25,7 @@
     'acco', /* (int) YR: related to game mode? */
 ]
 ```
-### Client Settings
+### Client Information
 ```js
 [
     'vers', /* (str) game client version */
@@ -44,7 +44,7 @@
     'pngs', /* (int) pings sent */
 ]
 ```
-### Match Player Data
+### Match Player Information
 ```js
 [
     'nam#', /* (str) player's name */
